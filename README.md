@@ -16,6 +16,9 @@ The objective is to understand firewall configuration, network segmentation, NAT
 | pfSense WAN | External firewall interface | 192.168.100.4 |
 | pfSense LAN | Internal gateway | 192.168.10.1 |
 | Ubuntu | Target / packet analysis machine | 192.168.10.10 |
+## 🖥️ Lab Architecture
+
+![pfSense Network Topology](screenshots/mermaid-diagram.png)
 
 
 ## Tools Used
