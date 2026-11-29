@@ -1,12 +1,14 @@
-# pfSense Cybersecurity Home Lab
+# 🛡️ pfSense Cybersecurity Home Lab
 
-## Overview
+
+
+## 🎯 Project Overview
 
 This project is a practical cybersecurity home lab built using VirtualBox, pfSense, Kali Linux and Ubuntu.
 
 The objective is to understand firewall configuration, network segmentation, NAT port forwarding, controlled traffic generation and packet analysis.
 
-## Lab Architecture
+## 🖥️ Lab Environment & Network Topology
 
 | Machine | Role | IP Address |
 |---|---|---|
@@ -27,7 +29,7 @@ The objective is to understand firewall configuration, network segmentation, NAT
 
 ## Practical Work Completed
 
-### 1. Network Configuration
+🔀 Network Interfaces
 - Created separate WAN and LAN virtual networks.
 - Configured pfSense WAN and LAN interfaces.
 - Configured Ubuntu with a static IPv4 address.
@@ -63,12 +65,11 @@ Observed:
 - TCP SYN packets
 - TCP RST packets
 - Source and destination IP addresses
-- TCP port information
 - ### Packet Analysis on Ubuntu
 
 ![Ubuntu Wireshark Packet Capture](screenshots/Wireshark-packet-capture.jpeg)
 
-## Learning Outcomes
+## 📚 Learning Outcomes
 
 - Understanding WAN and LAN segmentation.
 - Practical experience configuring pfSense.
@@ -77,7 +78,7 @@ Observed:
 - Generating controlled network test traffic.
 - Capturing and analysing packets using Wireshark.
 
-## Future Improvements
+## 🚀 Future Improvements
 
 - Implement and test firewall blocking rules.
 - Configure and document DHCP on pfSense.
@@ -85,6 +86,6 @@ Observed:
 - Analyse firewall logs.
 - Document before-and-after packet captures.
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This project is intended for educational purposes in an isolated, personally controlled virtual lab. All traffic testing is performed against lab machines.
