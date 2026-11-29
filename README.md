@@ -15,6 +15,7 @@ The objective is to understand firewall configuration, network segmentation, NAT
 | pfSense LAN | Internal gateway | 192.168.10.1 |
 | Ubuntu | Target / packet analysis machine | 192.168.10.10 |
 
+
 ## Tools Used
 
 - Oracle VirtualBox
@@ -32,24 +33,28 @@ The objective is to understand firewall configuration, network segmentation, NAT
 - Configured Ubuntu with a static IPv4 address.
 - Set up a shared VirtualBox NAT Network for Kali and pfSense WAN.
 
+- ![pfSense Dashboard](screenshots/pfsense-dashboard.jpeg)
+
 ### 2. Firewall Configuration
 - Created firewall rules for selected ICMP traffic.
 - Configured restricted TCP access to the pfSense WAN interface.
 - Explored firewall rule behaviour and traffic filtering.
+- ### Firewall Rules
+![pfSense Firewall Rules](screenshots/Firewall-rules.jpeg)
 
 ### 3. NAT Port Forwarding
 - Configured TCP port forwarding on port 8080.
 - Forwarded matching traffic from the pfSense WAN interface to Ubuntu.
 - Restricted the test source to the Kali machine.
+- ### NAT Port Forwarding
+![pfSense NAT Port Forwarding](screenshots/NAT-port-forwarding.jpeg)
 
 ### 4. Traffic Generation
 Used hping3 to generate controlled TCP SYN packets.
 
-Example:
+### Traffic Generation from Kali Linux
 
-```bash
-sudo hping3 -S -p 8080 -c 10 -i u500000 192.168.100.4
-```
+![Kali hping3 Traffic Test](screenshots/Kali-hping-terminal.jpeg)
 
 ### 5. Packet Analysis
 Used Wireshark on Ubuntu to capture and inspect forwarded TCP traffic.
@@ -59,6 +64,9 @@ Observed:
 - TCP RST packets
 - Source and destination IP addresses
 - TCP port information
+- ### Packet Analysis on Ubuntu
+
+![Ubuntu Wireshark Packet Capture](screenshots/Wireshark-packet-capture.jpeg)
 
 ## Learning Outcomes
 
